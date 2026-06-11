@@ -22,6 +22,10 @@ PRODUCT_BRAND := realme
 PRODUCT_MODEL := RMX2020
 PRODUCT_MANUFACTURER := realme
 
+# Maintainer Info
+LUMINE_MAINTAINER := rxtritik
+PRODUCT_MAINTAINER := rxtritik
+
 # Build info
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildFingerprint=realme/RMX2020/RMX2020:11/RP1A.200720.011/1652239672541:user/release-keys \
